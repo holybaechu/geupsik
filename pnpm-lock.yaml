@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       '@cloudflare/workers-types':
-        specifier: ^4.20260329.1
-        version: 4.20260702.1
+        specifier: ^5.0.0
+        version: 5.20261208.1
       '@internationalized/date':
         specifier: ^3.11.0
         version: 3.12.4
